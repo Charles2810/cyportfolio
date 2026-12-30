@@ -84,7 +84,7 @@ const Hero = () => {
             <i className="bi bi-linkedin text-lg"></i> LinkedIn
           </a>
           <a
-            href="mailto:condecharles28@gmail.com"
+            href="#contacto"
             className="inline-flex items-center gap-2 hover:opacity-50 transition-opacity"
           >
             <i className="bi bi-envelope text-lg"></i> Correo

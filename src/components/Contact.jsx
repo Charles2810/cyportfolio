@@ -18,8 +18,9 @@ const Contact = () => {
     const body = encodeURIComponent(
       `Nombre: ${formData.name}\nCorreo: ${formData.email}\n\nMensaje:\n${formData.message}`
     )
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`
-    setStatus('Abriendo tu cliente de correo para enviar el mensaje.')
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${subject}&body=${body}`
+    window.open(gmailUrl, '_blank', 'noopener,noreferrer')
+    setStatus('Se abrió Gmail con tu mensaje precargado. También puedes copiar el correo.')
     setFormData({ name: '', email: '', message: '' })
     setTimeout(() => setStatus(''), 5000)
   }
@@ -64,7 +65,9 @@ const Contact = () => {
               <div className="flex flex-wrap items-center gap-3">
                 <i className="bi bi-envelope text-xl"></i>
                 <a
-                  href={`mailto:${EMAIL}`}
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:opacity-50 transition-opacity break-all"
                 >
                   {EMAIL}

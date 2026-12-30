@@ -30,7 +30,7 @@ const Footer = () => {
               <i className="bi bi-linkedin"></i> LinkedIn
             </a>
             <a
-              href="mailto:condecharles28@gmail.com"
+              href="#contacto"
               className="hover:opacity-50 transition-opacity flex items-center gap-2"
             >
               <i className="bi bi-envelope"></i> Correo
