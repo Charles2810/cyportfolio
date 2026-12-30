@@ -19,14 +19,15 @@ const Header = () => {
     { href: '#sobre-mi', label: 'Sobre mí' },
     { href: '#servicios', label: 'Servicios' },
     { href: '#proyectos', label: 'Proyectos' },
+    { href: '#certificaciones', label: 'Certificaciones' },
     { href: '#contacto', label: 'Contacto' },
   ]
 
   return (
-    <header 
+    <header
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled 
-          ? 'bg-white/95 dark:bg-black/95 backdrop-blur-sm border-b border-black dark:border-white' 
+        isScrolled
+          ? 'bg-white/95 dark:bg-black/95 backdrop-blur-sm border-b border-black dark:border-white'
           : 'bg-white dark:bg-black'
       }`}
     >
@@ -39,17 +40,17 @@ const Header = () => {
               </div>
               <div className="absolute -top-1 -right-1 w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
             </div>
-            <span className="text-xl font-bold tracking-tight hidden sm:block">CHARLES</span>
+            <span className="text-lg font-bold tracking-tight hidden sm:block">CHARLES CONDE</span>
           </a>
 
           <div className="flex items-center gap-6">
             {/* Desktop Menu */}
-            <ul className="hidden md:flex space-x-8">
+            <ul className="hidden lg:flex space-x-6">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <a 
+                  <a
                     href={link.href}
-                    className="hover:opacity-50 transition-opacity duration-300 uppercase text-sm tracking-wider"
+                    className="hover:opacity-50 transition-opacity duration-300 uppercase text-xs tracking-wider"
                   >
                     {link.label}
                   </a>
@@ -59,17 +60,21 @@ const Header = () => {
 
             {/* Theme Toggle */}
             <button
+              type="button"
               onClick={toggleTheme}
               className="p-2 hover:opacity-50 transition-opacity"
-              aria-label="Toggle theme"
+              aria-label={isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
             >
               {isDark ? '☀️' : '🌙'}
             </button>
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden text-2xl"
+              type="button"
+              className="lg:hidden text-2xl"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label={isMobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-expanded={isMobileMenuOpen}
             >
               {isMobileMenuOpen ? '✕' : '☰'}
             </button>
@@ -78,10 +83,10 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <ul className="md:hidden mt-4 space-y-4">
+          <ul className="lg:hidden mt-4 pb-2 space-y-4 border-t border-black/20 dark:border-white/20 pt-4">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <a 
+                <a
                   href={link.href}
                   className="block hover:opacity-50 transition-opacity duration-300 uppercase text-sm tracking-wider"
                   onClick={() => setIsMobileMenuOpen(false)}

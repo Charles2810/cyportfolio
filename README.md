@@ -1,97 +1,41 @@
-# Portafolio de Charles
+# Portafolio — Charles Yourdan Conde Ugarteche
 
-Portafolio profesional desarrollado con React y Tailwind CSS. Una Single Page Application (SPA) moderna y responsiva que muestra proyectos, habilidades y experiencia.
+Portafolio web personal desarrollado con **React 19**, **Vite 8** y **Tailwind CSS 4**, desplegado en **Vercel**. Incluye perfil profesional, stack tecnológico categorizado, certificaciones verificables y **8 demos interactivas en ventana** (sin exponer repositorios privados).
 
-## 🚀 Características
+- **Sitio en producción:** [https://cycportfolio.vercel.app/](https://cycportfolio.vercel.app/)
+- **GitHub:** [@Charles2810](https://github.com/Charles2810)
+- **LinkedIn:** [Charles Yourdan Conde Ugarteche](https://www.linkedin.com/in/charles-yourdan-conde-ugarteche-7068a2173)
+- **Correo:** condecharles28@gmail.com
+- **WhatsApp:** [+591 78002997](https://wa.me/59178002997)
 
-- **Diseño Moderno**: Interfaz limpia con tipografía monospace y esquema de colores profesional
-- **Totalmente Responsivo**: Optimizado para todos los dispositivos
-- **Animaciones Suaves**: Transiciones y efectos visuales atractivos
-- **Estudios de Caso**: Modales detallados para cada proyecto
-- **Secciones Completas**: Inicio, Sobre mí, Servicios, Proyectos y Contacto
+## Demos interactivas incluidas
 
-## 🛠️ Tecnologías
+- **Urban Proyectos** — Sitio web corporativo + simulador de enrutamiento de leads ([urbanproyectos.pe](https://urbanproyectos.pe)).
+- **FichaCamba (MVP)** — Flujo PWA de 3 pasos para agendamiento de turnos.
+- **Remotion Faceless Kit (Pro & Lite)** — Preview vertical 9:16 con edición de hook y secuencia animada.
+- **Andina Trade — Registros** — Sistema de registro y seguimiento interno de operaciones.
+- **Gestión de Inventario** — Panel SaaS con métricas en vivo, búsqueda, alertas de stock bajo y alta de productos.
+- **Diagrama ER Interactivo** — Esquema PostgreSQL con relaciones PK/FK resaltables y SQL copiable.
+- **Landing SaaS Interactiva** — Toggle Mensual/Anual, selección de planes y vista Escritorio/Móvil.
+- **Biblioteca de Componentes UI** — Tabs, switch accesible, badges, snippet copiable y acordeón FAQ.
 
-- React 18
-- Vite
-- Tailwind CSS
-- JavaScript (ES6+)
+## Stack y arquitectura
 
-## 📦 Instalación
+- **React 19.3** + **Vite 8.4** + **Tailwind CSS 4.3** (`@tailwindcss/vite`)
+- Modal nativo `<dialog>` con `closedby="any"` + navegación Anterior/Siguiente
+- Code splitting por demo con `React.lazy` y `Suspense`
+- Headers de seguridad HTTP configurados en `vercel.json`
+- SEO básico (`Open Graph`, `canonical`, `robots.txt`, `sitemap.xml`)
+
+## Desarrollo local
 
 ```bash
-# Instalar dependencias
 npm install
-
-# Iniciar servidor de desarrollo
 npm run dev
-
-# Construir para producción
 npm run build
-
-# Vista previa de producción
 npm run preview
 ```
 
-## 📁 Estructura del Proyecto
+## Despliegue en Vercel
 
-```
-charles-portfolio/
-├── src/
-│   ├── components/
-│   │   ├── Header.jsx
-│   │   ├── Hero.jsx
-│   │   ├── About.jsx
-│   │   ├── Services.jsx
-│   │   ├── Projects.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Footer.jsx
-│   │   └── Modal.jsx
-│   ├── data/
-│   │   └── projectsData.js
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-├── tailwind.config.js
-└── vite.config.js
-```
-
-## 🎨 Personalización
-
-### Colores
-Edita `tailwind.config.js` para cambiar el esquema de colores:
-```javascript
-colors: {
-  primary: '#6366f1',
-  secondary: '#8b5cf6',
-  dark: '#0f172a',
-  light: '#f1f5f9',
-}
-```
-
-### Proyectos
-Modifica `src/data/projectsData.js` para agregar o editar proyectos.
-
-### Información Personal
-Actualiza los componentes en `src/components/` con tu información.
-
-## 🌐 Despliegue
-
-Este proyecto está listo para ser desplegado en:
-- Vercel
-- Netlify
-- GitHub Pages
-- Cualquier hosting estático
-
-## 📝 Licencia
-
-MIT License - Siéntete libre de usar este portafolio como base para el tuyo.
-
-## 👤 Autor
-
-**Charles**
-- Portfolio: [https://charles2810.github.io/showportafolio.github.io/](https://charles2810.github.io/showportafolio.github.io/)
-- GitHub: [@Charles2810](https://github.com/Charles2810)
-- LinkedIn: [Charles](#)
+El proyecto está configurado con `base: '/'` en `vite.config.js` y `vercel.json` para headers HTTP. Cada `git push` a la rama `main` despliega automáticamente en Vercel.

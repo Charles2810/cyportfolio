@@ -2,24 +2,28 @@ const Services = () => {
   const services = [
     {
       icon: 'bi-code-slash',
-      title: 'Desarrollo Full Stack',
-      description: 'Desarrollo aplicaciones web completas usando Blazor (.NET), Laravel (PHP) y tecnologías modernas tanto en frontend como backend.'
+      title: 'Desarrollo Web & CMS',
+      description:
+        'Sitios y aplicaciones web responsivas con React, Vite, Next.js, Tailwind CSS y WordPress, priorizando rendimiento, usabilidad y conversión.',
     },
     {
       icon: 'bi-database',
-      title: 'APIs y Bases de Datos',
-      description: 'Diseño e implementación de APIs RESTful y gestión de bases de datos SQL (MySQL) para sistemas robustos y escalables.'
+      title: 'Backend & Bases de Datos',
+      description:
+        'Desarrollo de servicios y APIs con Node.js y Python (Flask), junto con gestión y modelado de datos en PostgreSQL, SQL Server y Supabase.',
     },
     {
-      icon: 'bi-git',
-      title: 'Control de Versiones',
-      description: 'Experiencia con Git para control de versiones, trabajo colaborativo y despliegue de proyectos en entornos de producción.'
+      icon: 'bi-clipboard-check',
+      title: 'QA, UX & Mejora Continua',
+      description:
+        'Pruebas funcionales, detección de mejoras de experiencia de usuario (UX), documentación técnica y soporte continuo tras cada entrega.',
     },
     {
-      icon: 'bi-kanban',
-      title: 'Metodologías Ágiles',
-      description: 'Trabajo bajo metodología Scrum, con presentación de avances semanales y gestión eficiente de proyectos.'
-    }
+      icon: 'bi-people',
+      title: 'Producto & Clientes',
+      description:
+        'Levantamiento de requerimientos, demostraciones interactivas de plataformas digitales y acompañamiento directo hasta su lanzamiento.',
+    },
   ]
 
   return (
@@ -28,10 +32,10 @@ const Services = () => {
         <h2 className="text-4xl md:text-6xl font-bold mb-16 tracking-tight">
           SERVICIOS
         </h2>
-        
+
         <div className="grid md:grid-cols-2 gap-8">
           {services.map((service, index) => (
-            <div 
+            <div
               key={index}
               className="p-8 border border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300"
             >
