@@ -59,6 +59,15 @@ const Hero = () => {
             Ver Proyectos
           </a>
           <a
+            href="/CV-Charles-Conde.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 px-8 py-3 border-2 border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300 uppercase tracking-wider text-sm font-semibold"
+          >
+            <i className="bi bi-file-earmark-pdf"></i>
+            Ver CV
+          </a>
+          <a
             href="#contacto"
             className="px-8 py-3 border-2 border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300 uppercase tracking-wider text-sm font-semibold"
           >

@@ -113,16 +113,26 @@ const Contact = () => {
               </div>
             </div>
 
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-black text-white dark:bg-white dark:text-black text-xs uppercase tracking-wider font-semibold hover:opacity-80 transition-opacity"
-            >
-              <i className="bi bi-whatsapp text-base"></i>
-              Escribir por WhatsApp
-              <i className="bi bi-box-arrow-up-right text-[10px]"></i>
-            </a>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-black text-white dark:bg-white dark:text-black text-xs uppercase tracking-wider font-semibold hover:opacity-80 transition-opacity"
+              >
+                <i className="bi bi-whatsapp text-base"></i>
+                Escribir por WhatsApp
+                <i className="bi bi-box-arrow-up-right text-[10px]"></i>
+              </a>
+              <a
+                href="/CV-Charles-Conde.pdf"
+                download="CV-Charles-Yourdan-Conde-Ugarteche.pdf"
+                className="inline-flex items-center gap-2 px-5 py-2.5 border-2 border-black dark:border-white text-xs uppercase tracking-wider font-semibold hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-colors"
+              >
+                <i className="bi bi-download"></i>
+                Descargar CV
+              </a>
+            </div>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-4">
